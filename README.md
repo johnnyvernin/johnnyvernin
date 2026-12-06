@@ -48,6 +48,8 @@ Meu método é vibecoding com controle: decisão de produto e arquitetura são m
 
 A maior parte roda em código privado — mostro numa chamada.
 
+Contato: [johnnyvernin@gmail.com](mailto:johnnyvernin@gmail.com) · [X](https://x.com/johnnyvernin) · [Instagram](https://www.instagram.com/johnnyvernin) · [LinkedIn](https://www.linkedin.com/in/johnnyvernin)
+
 ---
 
 ## English
@@ -93,5 +95,7 @@ My method is vibe coding with guardrails: product and architecture decisions are
 2. **Verified before shipped.** I test on the real path; if it hasn't passed, it isn't done.
 
 Most of this runs on private code — happy to walk through it on a call.
+
+Contact: [johnnyvernin@gmail.com](mailto:johnnyvernin@gmail.com) · [X](https://x.com/johnnyvernin) · [Instagram](https://www.instagram.com/johnnyvernin) · [LinkedIn](https://www.linkedin.com/in/johnnyvernin)
 
 _Updated December 2026._

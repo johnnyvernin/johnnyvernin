@@ -30,6 +30,9 @@ Vibecoding é o meu método: eu defino o produto, dito a arquitetura e dirijo os
 
 **Experimentos abertos** — [tempsecret](https://github.com/johnnyvernin/tempsecret) (senhas e tokens criptografados), [botzap](https://github.com/johnnyvernin/botzap) (bot de WhatsApp em Python), [locksmith-crm-py](https://github.com/johnnyvernin/locksmith-crm-py) (financeiro e estoque para pequenos negócios), [One-Second-Daily](https://github.com/johnnyvernin/One-Second-Daily) (app Android em Kotlin), [alexa-chatgpt-skill](https://github.com/johnnyvernin/alexa-chatgpt-skill) (skill de Alexa com API de LLM) e [AI-Image-Detector-MVP](https://github.com/johnnyvernin/AI-Image-Detector-MVP) (detector de imagens geradas por IA).
 
+**Operação de sites, servidores e serviços** — Três sites em produção: [pousadasbr.com](https://pousadasbr.com) (diretório com cerca de 2.900 páginas), [hotelpousadadopapa.com](https://hotelpousadadopapa.com) e [lilianevernin.adv.br](https://lilianevernin.adv.br). Por trás: gerador de páginas em lote com publicação controlada, serviços self-hosted em stacks Docker em dois servidores (busca web via MCP, OCR, ponte de WhatsApp), watchdog de filas e verificação pós-deploy. Serviço que deixa de fazer sentido é desligado e arquivado, não esquecido — a API de otimização de imagens Pixifyer foi desativada em dez/2026.
+`Docker · Cloudflare Workers + D1 · VPS · monitoramento`
+
 **Como eu trabalho**
 
 1. **Eu decido, o modelo digita.** Escopo, dados e regra de negócio são meus. A IA acelera a execução, não a escolha.
@@ -65,6 +68,9 @@ Vibe coding is my method: I set the product, dictate the architecture and direct
 `Python · MCP · Crawl4AI · SearXNG · Docker`
 
 **Open experiments** — [tempsecret](https://github.com/johnnyvernin/tempsecret) (encrypted secrets), [botzap](https://github.com/johnnyvernin/botzap) (WhatsApp bot in Python), [locksmith-crm-py](https://github.com/johnnyvernin/locksmith-crm-py) (finance and inventory for small business), [One-Second-Daily](https://github.com/johnnyvernin/One-Second-Daily) (Android app in Kotlin), [alexa-chatgpt-skill](https://github.com/johnnyvernin/alexa-chatgpt-skill) (Alexa skill with an LLM API) and [AI-Image-Detector-MVP](https://github.com/johnnyvernin/AI-Image-Detector-MVP) (AI-generated image detector).
+
+**Site, server and service operations** — Three sites in production: [pousadasbr.com](https://pousadasbr.com) (a directory with roughly 2,900 pages), [hotelpousadadopapa.com](https://hotelpousadadopapa.com) and [lilianevernin.adv.br](https://lilianevernin.adv.br). Behind them: a batch page generator with controlled publishing, self-hosted services on Docker stacks across two servers (web search over MCP, OCR, WhatsApp bridge), a queue watchdog and post-deploy verification. A service that stops making sense is shut down and archived, not forgotten — the Pixifyer image-optimization API was decommissioned in Dec 2026.
+`Docker · Cloudflare Workers + D1 · VPS · monitoring`
 
 **How I work**
 

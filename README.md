@@ -30,7 +30,7 @@ Meu método é vibecoding com controle: decisão de produto e arquitetura são m
 **Conteúdo e SEO/GEO** — Em [lilianevernin.adv.br](https://lilianevernin.adv.br), a pauta sai do Search Console e de perguntas reais de clientes, cada página vai com dados estruturados, e uma checagem automática roda na URL no ar antes de publicar. Feito para o Google e para motores de resposta por IA (GEO).
 `HTML · Schema.org · automação de publicação`
 
-**Sites e gerador de páginas** — [pousadasbr.com](https://pousadasbr.com), um diretório com 2.907 páginas, e [hotelpousadadopapa.com](https://hotelpousadadopapa.com), mais um gerador que monta, valida e publica landing pages em lote, com homologação separada.
+**Sites e gerador de páginas** — Um diretório com cerca de 2.900 páginas, um site de reservas de pousada, mais um gerador que monta, valida e publica landing pages em lote, com homologação separada.
 `HTML/CSS · Docker · Cloudflare Workers · D1`
 
 **crawl-stack** — Servidor MCP self-hosted que põe Crawl4AI e SearXNG atrás de uma interface só, trocando um serviço pago de coleta por infraestrutura própria. Todos os agentes da frota usam.
@@ -78,7 +78,7 @@ My method is vibe coding with guardrails: product and architecture decisions are
 **Content and SEO/GEO** — At [lilianevernin.adv.br](https://lilianevernin.adv.br), topics come from Search Console and real client questions, every page ships with structured data, and an automated check runs against the live URL before publishing. Built for Google and for AI answer engines (GEO).
 `HTML · Schema.org · publishing automation`
 
-**Sites and a page generator** — [pousadasbr.com](https://pousadasbr.com), a directory with 2,907 pages, and [hotelpousadadopapa.com](https://hotelpousadadopapa.com), plus a generator that builds, validates and publishes landing pages in batches, with isolated staging.
+**Sites and a page generator** — A directory site with about 2,900 pages, a hotel booking site, plus a generator that builds, validates and publishes landing pages in batches, with isolated staging.
 `HTML/CSS · Docker · Cloudflare Workers · D1`
 
 **crawl-stack** — Self-hosted MCP server that puts Crawl4AI and SearXNG behind one interface, replacing a paid crawling service with owned infrastructure. Every agent in the fleet uses it.
